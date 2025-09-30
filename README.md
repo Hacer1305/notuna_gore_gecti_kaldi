@@ -1,0 +1,1 @@
+# notuna_gore_gecti_kaldi
